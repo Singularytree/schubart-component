@@ -1,0 +1,671 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,top=23mm,bottom=24mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,xcolor,fancyhdr}
+\definecolor{blue}{HTML}{14314E}
+\definecolor{green}{HTML}{146C68}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{green}SINGULARITREE \quad / \quad CELESTIAL MECHANICS}
+\fancyhead[R]{\small\sffamily REVISION 3 \quad 17 DEC 2026}
+\fancyfoot[L]{\small\sffamily\color{blue}The Schubart branch \quad / \quad Computer-assisted argument}
+\fancyfoot[R]{\sffamily\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\raggedbottom
+\newcommand{\hd}[1]{{\LARGE\sffamily\bfseries\color{blue}#1\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\smallskip{\large\sffamily\bfseries\color{green}#1\par}}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\T}{\mathbb T}
+\newcommand{\ii}{\mathrm i}
+\begin{document}
+\hd{From Schubart to retrograde revolution\\[3pt] {\Large The full marked component and quasiperiodic confinement}}
+{\large\color{green}Singularitree \quad / \quad Research draft for independent review\par}
+\sub{Question and answer}
+Can one verify positive phase volume near a continuum of relative periodic orbits without enclosing a normal form at every parameter? We test the normal form at the regularized Schubart collision orbit. Both the transverse twist and the derivative of the angular advance are nonzero there. Analytic continuation then excludes persistent degeneracy even across intervals of instability.
+
+\textbf{Theorem.} In the planar Newtonian problem of three unit masses, set the centre of mass and total linear momentum to zero. Consider the connected component of the two-collision Schubart solution among all labelled relative periodic orbits with a marked finite return time, as defined in section 22. At \emph{every collision-free spectrally stable member}, every open neighbourhood of its trajectory saturated by common rotations contains a set of positive finite Liouville volume of initial conditions on collision-free quasiperiodic motions that stay there for all positive and negative time. The same holds for smooth measure on the member's energy shell. One can take motions on invariant four-tori with rationally independent frequencies. The assertion includes exact internal resonances among the simple multipliers.
+
+\textbf{Component classification (sections 13--25).} The entire component consists of the constructed analytic path and its planar reflection. Every marked period on the component is primitive modulo rotations. Each orientation runs from the Schubart germ to the limit of opposite circular revolutions. In the first chart use the signed height $b$ of the central mass in the symmetric launch of section 3, at the seed energy. There are exactly two changes of planar spectral stability on this path,
+\[
+ 0.410<b_1<0.411,\qquad 0.717<b_2<0.719.
+\]
+The path is unstable strictly between the two transitions. It is spectrally stable from the start to the first transition and from the second transition all the way to the hierarchical limit. The phase-volume conclusion holds at every collision-free spectrally stable member, including both transition orbits. The endpoints at collision and infinite separation serve as limits only.
+
+\textbf{Further consequences.} Section 26 gives the exact number of members at each signed momentum. Sections 27--30 give at least $cN^{3-\varepsilon}$ distinct inertially periodic motions with $N$ visits to a local section in any such tube, for every sufficiently large integer $N$, with $0<\varepsilon<1$ fixed and $c>0$ depending on the choices.
+
+\sub{Relation to the historical assertion}
+H\'enon [1] studied a family from Schubart to retrograde revolution. His expectation, quoted in [2, p.~13], concerns a \textquotedblleft region of finite measure in phase space\textquotedblright. Later authors [3] discuss KAM stability of BHH orbits more broadly. Montgomery [4, p.~11] describes an analytic family. We prove a phase-volume statement for the full marked Schubart component. It permits angular momentum to vary. It gives neither Lyapunov stability of the central orbit nor a fixed-momentum assertion at every resonance. Identifying all numerical catalogue entries or proving uniqueness among all topologically similar solutions is a different question.
+\newpage
+\hd{1\quad Which family is covered?}
+Work on one negative energy shell. Newtonian dilation $(q,v)\mapsto(aq,a^{-1/2}v)$ changes time by $a^{3/2}$, energy by $1/a$ and angular momentum $L$ by $\sqrt a$. The normalization used at the seed is specified on page 3. A relative periodic orbit returns to a common rotation of its initial labelled state. Its marked period is the time to the chosen return after dividing by rotations. We start with the whole two-collision period, retaining labels.
+
+\sub{Analytic continuation within the component}
+Start with the analytic germ in $L$ proved below. Take all continuations by overlapping nonconstant real analytic arcs of marked relative periodic solutions at fixed energy, with the same germ on overlaps up to section, phase and analytic reparametrization. Use local analytic parameters, allowing isolated critical points of $L$. Periods are finite, the reduced trajectories nonstationary and the only permitted singularities are isolated regularizable binary collisions. This permits continuation across unstable arcs, folds and changes of section. Merely switching to a different solution curve at an intersection is excluded. No hypothesis about the twist or the linear stability of intermediate members enters the definition.
+
+The data in each arc can equivalently be given by a noncollision section point, momentum and a locally chosen return along the marked orbit, depending analytically on the parameter. Rotations act freely since at least one position is nonzero. On the fixed-energy section one can use coordinates $(\theta,L,z)$ with form
+\[
+ d\theta\wedge dL+\Omega_0,\qquad
+ \Omega_0=dq_1\wedge dp_1+dq_2\wedge dp_2 .
+\]
+Indeed use the orientation of a nonzero Jacobi vector as one angle and Cartesian coordinates in its frame for the others. In the cotangent lift its conjugate momentum is $L$, by pairing the canonical one-form with the rotation generator. In the remaining three pairs choose a coordinate varying with the flow (interchange its position and momentum with a sign if needed). Fix it as section and solve the energy for its conjugate by transversality. Restriction gives the stated form. The return preserves it since time variations pair with the differential of energy on tangent vectors. Equivariance and conservation thus give a germ
+\[
+ (\theta,L,z)\longmapsto(\theta+\alpha(L,z),L,F_L(z)).
+\]
+Different sections along the same orbit give symplectically conjugate germs by the flow. Local lifts of the angle differ by constants in $2\pi\mathbb Z$. Binary passages give analytic germs by page 3. Nonstationarity also ensures $dH,dL$ are independent, since dependence would give a relative equilibrium.
+
+\newpage
+\hd{2\quad A regularized shooting problem}
+Use the left, central and right labels $l,m,r$. Launch on the real axis at $(-1,0,1)$ with velocities $(v,-2v,v)$, $v>0$, and energy $E=3v^2-5/2$. Write $d=q_m-q_l$, $R=q_r-(q_l+q_m)/2$. Here and below planar vectors can also mean complex numbers. The momenta are $p=\dot d/2$, $P=2\dot R/3$. With $d=X^2$, $Y=2\bar X p$, the canonical one-form is unchanged. Set $dt=|X|^2\,d\tau$. On the zero level of
+\[
+ K=|Y|^2/4-1+|X|^2\left(3|P|^2/4-E
+ -|R-X^2/2|^{-1}-|R+X^2/2|^{-1}\right)
+\]
+Hamilton's equations are the physical ones with changed time away from collision, since $K=|X|^2(H-E)$. At $X=0$, $|Y|=2$, $X'=Y/2$. The field is analytic there for $R\ne0$. At the ends of any such passage the covering is locally invertible and canonical. The regularized fixed-level return is symplectic by the same restriction argument as on page 2. Flow analyticity and the analytic implicit function theorem apply to hits on transverse outgoing sections.
+
+Initially $(X,Y,R,P)=(1,-3v,3/2,v)$. In the real invariant subspace seek $X(T)=P(T)=0$. The reversal $(X,Y,R,P)\mapsto(-X,Y,R,-P)$ fixes the hit, is antisymplectic and preserves $K$. At $2T$ the state is $(-1,-3v,3/2,-v)$. Exchanging the extremes and rotating by $\pi$ gives the starting state. Repetition produces the second collision with the other extreme.
+
+\sub{Uniqueness for this symmetric launch}
+In physical time before the first hit put $s=d>0$, $b=R-s/2$. Then
+\[
+ \ddot s=-2/s^2+1/b^2-1/(b+s)^2,\quad
+ \ddot R=-\tfrac32\big(b^{-2}+(b+s)^{-2}\big).
+\]
+On a shooting solution $\dot R$ decreases to zero. Thus $R\ge3/2$ and $s$ decreases from 1, since $\ddot s<0$ there. The first acceleration increases with $s$ and decreases with $R$. The second increases with $R$ and decreases with $s$ by differentiation. For two successful speeds, the larger gives smaller $s$, larger $R$ and strictly increasing gaps by integration from the strict initial velocity inequalities. It collides first, with $\dot R$ still strictly larger than the other's positive value, impossible. This proves uniqueness in this symmetry class.
+
+\newpage
+\hd{3\quad From the shot to a return map}
+The interval calculation in sections 9--10 proves existence with
+\[
+\begin{split}
+ v&=0.41431772726894094534582758243574423609759\ \pm10^{-28},\\
+ T&=1.17699439663884136865080905366055444445446\ \pm10^{-25}.
+\end{split}
+\]
+The only collision on the first half is at $T$ by strict monotonicity of the real $X$ and separation of the two remaining pairs. Each pair that collides does so just once per marked period. Thus no smaller labelled reduced period is possible.
+
+\sub{Section at the symmetric configuration}
+Use $D=q_r-q_l$, $B=q_m-(q_l+q_r)/2$. In the frame of $D$ write $D=(a,0)$ and impose $B=(0,b)$ as section. The conjugate momenta in this frame are $C=(c,e)$ and $F=(f,g)$. Directly,
+\[
+ d=D/2+B,\quad R=3D/4-B/2,\quad p=C/2+3F/4,\quad P=C-F/2.
+\]
+These formulas preserve the canonical one-form before the rotation, which contributes $L\,d\theta$. On the section keep $(a-2,b,c,g)$ as reduced coordinates. Solve
+\[
+ e=(L+bf)/a,\qquad
+ c^2+e^2+3(f^2+g^2)/4-1/a-2(a^2/4+b^2)^{-1/2}=E .
+\]
+At the base $f=-2v$ the scalar energy derivative is $-3v$. The reduced form is $da\wedge dc+db\wedge dg$.
+
+Transport the data to $2T$ at fixed fictitious time. At the exact shot replace the constant term by the exact state from symmetry. Adjust time by solving $D\cdot B=0$, with $D=R+d/2$, $B=3d/4-R/2$. Its derivative at return is $6v$, by the reversed velocities and $|X|=1$. Then exchange the extreme labels, aligning the new $D$ with the positive axis. Before the exchange let $C=3P/4+p/2$, $F=p-P/2$. The new four entries are
+\[
+ |D|-2,\quad -D\times B/|D|,\quad D\cdot C/|D|,\quad -D\times F/|D|.
+\]
+The advance is $\pi+\arg D$ in the starting frame. On the full section the square of this exchanged return is the labelled return by permutation equivariance and uniqueness of the chosen hits.
+
+\newpage
+\hd{4\quad The two nondegeneracy tests}
+At $L=0$ reflection in the launch axis splits the reduced derivative $A$ of the exchanged return into symplectic blocks on $(a,c)$ and $(b,g)$. The verified block traces, in order, belong to $(0.1049,0.1051)$ and $(-1.4363,-1.4360)$. Thus each block has a unit upper eigenvalue $\mu_j$ and its conjugate. For $p=1,2$ and $0<|k_1|+|k_2|\le4$ the computed bounds are
+\[
+ |\mu_1^{pk_1}\mu_2^{pk_2}-1|>0.020\ (p=1),\qquad >0.042\ (p=2).
+\]
+In particular the labelled derivative has four simple unit eigenvalues. The fixed point continues analytically in $L$ by invertibility of $I-A$ and $I-A^2$, uniquely for both returns. Its derivative for the half map $G$ is $u=(I-A)^{-1}\partial_L G$. At $T$ the derivative along this branch of $\operatorname{Im}X$ is in $(0.345,0.346)$. Adjusting the time to $\operatorname{Re}X=0$ does not change it since the transverse velocity vanishes there. Therefore small nonzero $L$ gives collision-free arcs near the first hit and, by exchange symmetry, the other. Compactness handles the remaining arc. The half advance derivative, evaluated with the same $u$, belongs to $(0.0814,0.0815)$ by differentiating $\arg D$.
+
+\sub{Cubic calculation}
+Take upper eigenvectors with position component 1 and momentum component $(\mu-A_{11})/A_{12}$ in each block (both denominators positive). In this basis and its conjugates write $G=\Lambda x+f_2+f_3+\cdots$ at zero momentum. Use ordinary monomial coefficients. For a degree-two multi-index $m$ set
+\[
+ h_{i,m}=(f_2)_{i,m}/(\lambda^m-\lambda_i).
+\]
+Comparing degrees two and three under $x=y+h(y)$ eliminates the quadratic and leaves $f_3+Df_2 h$ at cubic order. A cubic substitution cannot change the coefficient of $y_i y_j\bar y_j$ in component $i$ because the input multiplier is $\lambda_i$. Divide this coefficient by $\lambda_i$ and take imaginary parts for the two upper modes. The interval output gives the matrix
+\[
+ U\in\begin{pmatrix}1.318875&2.478481\\1.938319&-0.424421\end{pmatrix}
+ \ \pm10^{-6}\ \text{entrywise},\qquad -5.364<\det U<-5.363 .
+\]
+All divided real parts enclose zero. The formal reason for pure imaginary coefficients is the canonical normalization on the next page.
+
+\newpage
+\hd{5\quad The angular variable matters}
+At a simple elliptic return without relations through order four, choose canonical coordinates analytic in $L$ locally. Simple eigenlines pair only with their reciprocal lines by symplecticity and the pairing there is nonzero by nondegeneracy. Scale real and imaginary parts to a symplectic basis with rotations. Write $w_j=(q_j-\ii p_j)/\sqrt2$, $J_j=|w_j|^2$, $\varphi_j=\arg w_j$. The form is $d\varphi_j\wedge dJ_j$ per plane.
+
+A canonical normalization through degree three gives
+\[
+ w_j'=e^{\ii(\omega_j(L)+(B(L)J)_j)}w_j+O(|w|^4),\qquad B=B^t\ \text{real}.
+\]
+Indeed factor off the rotation. The first nonlinear homogeneous vector $V_d$ of degree $d=2$, then $3$, satisfies $d_{\rm ext}(\iota_{V_d}\Omega_0)=0$ by the degree $d-1$ symplectic equation. Radial integration gives a Hamiltonian of degree $d+1$. Conjugation by a homogeneous Hamiltonian time-one flow of that order adds its generating polynomial minus its rotation pullback, up to sign, by composition to degree $d$. Divide noninvariant coefficients by the corresponding nonzero difference factors, pairing conjugates. Only action products in degree four remain. Their Hamiltonian gives the symmetric Hessian $B$. Uniqueness of the quadratic cancellation and the cubic comparison on page 5 identify the divided resonant coefficients with $\ii B$ in this basis. General eigenvector scalings rescale columns by nonzero squared moduli, and conjugation of a mode changes its row sign. Thus $\det U\ne0$ tests invertibility.
+
+\sub{The combined derivative}
+All $L$-dependent symplectic changes $z=\psi_L(w)$, including translation of the centre, lift to the full section by a correction to $\theta$. The mixed term in the pullback is $\eta\wedge dL$ with $\eta(v)=\Omega_0(D\psi_L v,\partial_L\psi_L)$. It is closed in $w$ by closedness of the form. Subtract its local primitive from the old angle in the substitution. For the resulting symplectic return the same mixed-term identity gives
+\[
+ \theta'=\theta+\beta(L)+\omega'(L)^t J+O(|w|^3),\quad
+ \mathcal B=\begin{pmatrix}B&\omega'\\(\omega')^t&\beta'\end{pmatrix}.
+\]
+Indeed the linear rotation contributes $-\omega'^t dJ$ to $\eta$ and the remaining mixed coefficients are $O(|w|^2)$. The centre advance $\beta$ is unchanged. Reflection conjugates the reduced maps at $L$ and $-L$, so simple eigenvalues have zero first derivative at zero. Thus $\det\mathcal B\ne0$ at the seed, since $\beta'\ne0$. All entries double on squaring in these coordinates.
+
+\newpage
+\hd{6\quad Propagation along the family}
+We give details because a bare appeal to analyticity of real rotation angles would fail in unstable regions. On a complexified analytic arc the characteristic polynomial has holomorphic coefficients. Its discriminant and the derivative of $L$ have isolated zeros since neither vanishes identically at the seed. This follows successively on overlapping arcs by the one-variable identity theorem. Away from the zeros, eigenvalues can be continued along paths by simplicity. Reciprocal pairs are preserved. No eigenvalue is zero. Remove also relations $\lambda_1^{k_1}\lambda_2^{k_2}=1$ for one representative per pair and $0<|k|_1\le4$. The product of these differences over all such indices is single-valued by signed permutation symmetry and bounded near a discriminant zero since the roots and inverses are locally bounded. Removable singularities and the seed test give isolated zeros. This argument uses the labelled return.
+
+\sub{A complex invariant}
+On the complement, take reciprocal eigenvectors $e_j,f_j$ normalized by $\Omega_0(e_j,f_j)=-\ii$. Write coordinates along them as $w_j,\tilde w_j$. Use the algebra of page 5, with $\tilde w_j$ replacing $\bar w_j$, and divide the resonant coefficient by $\ii\lambda_i$ to define $B_{ij}$. This is holomorphic locally. The complex canonical elimination of page 6 works identically with action $w_j\tilde w_j$. In the reciprocal component the divided phase change has opposite sign by Hamilton's equations. Rescaling the pair inversely leaves $B$ unchanged. Swapping the pair can be done by $(e_j,f_j)\mapsto(f_j,-e_j)$, negating the action and reversing the representative phase. It changes the corresponding row and column signs. Permuting pairs permutes rows and columns. Take $\omega'_j=\lambda'_j/(\ii\lambda_j)$ with derivative in $L$, and differentiate the lifted advance in $L$ as well. The same row and column rules hold for $\mathcal B$. Both determinants are single-valued and invariant under section changes by the cubic conjugacy comparison and invariance of centre advance.
+
+Each sufficiently small complex parameter disc minus the isolated excluded points is connected. Thus neither determinant can vanish identically on any open subarc by continuation from the seed. In particular at a real simple elliptic member, nearby real members can be chosen with both determinants nonzero and with no low relations, even if the member itself is resonant. Indeed simple unit roots persist on the circle by uniqueness under reciprocal conjugation. Collision avoidance is open on a compact period. The argument transports nonidentity, with no numerical claim about the distance to the next exceptional point.
+
+\newpage
+\hd{7\quad Obtaining full-dimensional tori}
+Pick such a good member. If the mark is a multiple $m$ of the least reduced period, use the primitive return. A nonstationary periodic trajectory has discrete time stabilizer. The marked germ is the $m$th power by transversality. Its simple unit roots force simple unit roots of the primitive derivative, and any low relation there would persist on powering. The primitive fixed point continues by the implicit function theorem and agrees locally with the marked centre by uniqueness for the power. The frequency derivatives and twists of the power multiply by $m$ by iteration of the normalized map. Thus the primitive test passes as well.
+
+Fix its momentum $L_0$. Write $(J_1,J_2,L-L_0)=\rho^2 p$ on a fixed ball $I$ compactly inside $(0,\infty)^2\times\RR$, with a larger ball for margins. Set $q=(\varphi_1,\varphi_2,\theta)$ modulo $2\pi$. The form rescales by a constant and pages 5--6 give
+\[
+ P=p+O(\rho^3),\qquad Q=q+\xi+\rho^2\mathcal B p+O(\rho^3)
+\]
+where $\xi=(\omega(L_0),\beta(L_0))$. Divide Cartesian coordinates by $\rho$ and apply polar coordinates away from the axes to see the same orders in any fixed finite derivative norm. All expansions are analytic there.
+
+The map is exact for the action primitive. The difference of the transported and initial primitives is closed. The transverse polar terms extend smoothly through the axes as Cartesian symmetrized primitives, so the first two angle periods vanish by contraction. The third period vanishes by equivariance and exact preservation of $L$. Solve for $p$ in $(P,q)$ by uniform first derivative closeness to identity and the margins. Then $(p-P)dq+(Q-q)dP$ is exact since it equals $p\,dq-P\,dQ+d(P\cdot(Q-q))$. The generator in the convention of [5] is
+\[
+ \xi\cdot P+\rho^2 P^t\mathcal B P/2+h(P,q),\qquad h=O(\rho^3)
+\]
+in all fixed finite smooth norms after adjusting a constant, by integration on bounded paths.
+
+\sub{Smallness in Shang's theorem}
+Use [5, Theorem 1.1, (1.1)--(1.7), (1.10) and the smoothness remark] with $n=3,\tau=5,\lambda=7,\alpha=\sqrt2$. Then $\tau>n+1$, $\lambda>\tau+1$, and $\alpha>1$ avoids $i/\lambda+j$ for nonnegative integers $i,j$. The linear frequency map has complex lower and upper Lipschitz bounds $\theta_0=m_0\rho^2,\Theta=M_0\rho^2$ by invertibility. Take extension radius 1 and $\gamma=c\rho^2$ for small fixed $0<c<m_0/2$.
+
+\newpage
+\hd{8\quad Phase volume and physical time}
+The upper limit $\min(1,\Theta/2)$ of [5] holds. The stretch $\gamma/\Theta$ is fixed. The norm of order $\alpha\lambda+\lambda+\tau$ is $O(\rho^3)$, smaller than the theorem's bound $\delta_0\gamma^2\theta_0/\Theta^2=\delta_0c^2m_0\rho^2/M_0^2$ for small $\rho$, with $\gamma\le1$. The integrable part is entire. The frequency ellipsoid of half radius lies at least $2\gamma$ inside the image for sufficiently small $c$. For $k\in\mathbb Z^3\setminus\{0\}$, violating
+$|e^{\ii k\cdot\omega}-1|\ge\gamma|k|^{-5}$
+costs strips about $k\cdot\omega=2\pi j$ of width $O(\gamma |k|^{-6})$ by the sine bound. At most $O(1+\rho^2|k|)$ meet the ellipsoid and each has volume bounded by width times $O(\rho^4)$. Summation costs $O(c\rho^6)$, less than the half ellipsoid's volume.
+
+The theorem supplies a Whitney family conjugated to these translations. Its smooth frequency map surjects onto the admissible set, so its parameter set has positive measure by local Lipschitz continuity. Estimate (1.10) gives first derivative closeness of the embeddings to the identity of order $O(\rho)$ since $\Theta/\gamma^2=O(\rho^{-2})$ and the stretch is fixed. Whitney extensions are local diffeomorphisms near the parameter set. Hence the union has positive section measure by change of variables. One may restrict to compact subsets of positive measure. On each torus the pulled-back form is constant by dense translation and exact, hence zero by integration on coordinate two-tori.
+
+\sub{Suspension}
+A small primitive section has no intermediate hits near the reference trajectory, by compactness away from the end flow boxes and transversality near the ends. Work modulo rotations for this observation. The positive smooth physical roof $r(q)$ over each translation differs from its mean by a smooth coboundary $u(q+\omega)-u(q)$. Divide each nonconstant Fourier coefficient by $e^{\ii k\cdot\omega}-1$; smoothness and the polynomial lower bound give convergence with every derivative. Adding $u(q)$ to suspension time conjugates the flow to constant roof. The result is a linear flow on a four-torus, with rational independence by the same frequency bound. Small time flow boxes give positive shell measure. All arcs lie in the prescribed tube by compactness and continuous dependence, first choosing the good orbit close enough and then shrinking $\rho$. The motion stays there by concatenation.
+
+Finally dilate a compact positive-measure subset by factors in a short closed interval about 1. The energy becomes $E/a$, so the product map has smooth inverse $a=E/H$, followed by inverse dilation. Fubini and change of variables give positive finite phase volume while all trajectories remain in the tube. This also proves the stated limit assertion.
+
+\newpage
+\hd{9\quad Validated transport}
+All constants below are rational bounds. Use the files \texttt{flow.py}, \texttt{transport.cpp} and \texttt{section.py}. Write $X=(x,y)$, $Y=(u,v_y)$ and $s=x^2+y^2$. Put $d_\pm=R\pm X^2/2$, $g_\pm=d_\pm/|d_\pm|^3$, $h=E+\sum|d_\pm|^{-1}-3|P|^2/4$. Direct differentiation of $K$ gives
+\[
+ X'=Y/2,\quad R'=3sP/2,\quad P'=-s(g_++g_-),\quad
+ Y'=2Xh+s\begin{pmatrix}x&y\\-y&x\end{pmatrix}(g_--g_+).
+\]
+In analytic extensions squared lengths are bilinear. Bounds use the Hermitian norm. On each time disk of radius $r_0=1/40$ permit changes of $(X,Y,R,P)$ from their real step values bounded in norm by $(a,b,c,d)=(.05,.45,.05,.12)$. Let $X_0,Y_0,P_0$ denote upper norm bounds at the real start. The pair changes are bounded by $D=c+X_0a+a^2$ since multiplication by a real planar vector has norm its length and complexified multiplication has norm at most twice the length.
+
+For each pair let $l$ be a lower bound for its starting length from its first coordinate. Check $l>2D$. For actual length $r$ and change $u+\ii v$,
+\[
+ \Re\big((d_\pm+u+\ii v)^2_{\rm dot}\big)
+ \ge(r-|u|)^2-|v|^2\ge(r-D)^2
+\]
+by minimizing for $|u|\le D$ and $|u|^2+|v|^2\le D^2$. Thus the positive real square root continues and the sum of force bounds is $F=\sum(l+D)/(l-D)^3$ by monotonicity. Write $G=\sum1/(l-D)$, $U=X_0+a$, $V=P_0+d$. In state order the checked derivative bounds are
+\[
+ (Y_0+b)/2,\quad 2U(|E|+G+3V^2/4)+U^2(X_0+2a)F,
+ \quad 3VU^2/2,\quad U^2F .
+\]
+Each times $r_0$, plus $.002$, is below its allowed change. Integration along complex rays rules out first exit. The holomorphic ODE existence and continuation theorem applies since the closure stays in a bounded nonsingular set with a fixed square root branch. Every component stays below 5 in modulus. The additional test $u+b<0$ gives monotone real $x$ along the base arc.
+
+\newpage
+\hd{10\quad Coefficients and certificates}
+At each step retain the polynomial in section deviations through degree three, and separately the first derivative in $L$. All higher incoming terms may be set to zero since they do not influence retained coefficients. If $b_0$ bounds the maximum sum of absolute nonconstant coefficients of any component, take a lower positive radius $\epsilon\le .001/(1+b_0)$. Complex perturbations then have norm below $.002$ per vector. For step $\Delta$ and spatial degree $j$, the Cauchy integral bound in time and all spatial variables bounds the tail from time order $N$ by
+\[
+ 5\epsilon^{-j}(\Delta/r_0)^N/(1-\Delta/r_0).
+\]
+The checks use $0<\Delta<r_0$. Each retained coefficient is enlarged by this bound before reuse.
+
+The arithmetic graph uses ordinary convolution, integrating the right side at order $k$ by division by $k+1$. For $z=w^{-1/2}$ use $2wDz=-zDw$ with the spatial Euler operator at positive degree and the time Euler operator at spatial degree zero. At spatial degree $j>0$, time $k$, the unknown has factor $2jw_{0,0}$, and the term from a positive spatial degree $l$ of $w$ has weight $2j-l$. For degree zero the analogous weight is $2k-m$ at time index $m>0$. This gives the two recurrences in the kernel. Decimal transfers use enclosing Arb strings. Proof checks fail on an unresolved sign.
+
+\sub{Shooting}
+With the centre and half-widths on page 4, call the latter $\delta_v,\delta_t$. Use 230 steps and $N=54$. At the two time faces, for the entire speed interval, $x$ has opposite signs, positive first, of magnitude above $0.98\delta_t$. Strict decrease gives a unique zero time continuous in $v$. At the two speed endpoints evaluated at centre time, $|x|<\delta_t$. The disk test there bounds $|X'|<3$ and $F<6$ (also follows from $U$ small and $R$ above $1.6$). Hence changing to zero time costs at most $100\delta_t^3$ in $P$ by integrating $|X|^2 F$. The resulting $P$ signs are negative then positive, with magnitudes between $1.68$ and $1.69$ times $\delta_v$. The intermediate value theorem and section 2 finish the shot.
+
+\sub{Jet}
+The full exchanged arc uses 400 steps and $N=53$. The time correction uses three formal Picard substitutions in an extra time variable, each gaining one order. Solve energy at input and section at output one degree at a time by subtracting each residual divided by the nonzero base derivative. All coefficients in \texttt{return.json} are regenerated from these operations.
+
+\newpage
+\hd{11\quad Checks by other routes}
+\sub{Reversing the quarter arc}
+At $L=0$ integrate to the middle with 169 steps, $N=48$. In the frame of the outer Jacobi vector $R$, rotate $X,Y$ by minus half its angle, and $P$ by minus its angle. These frames are analytic near the hit. Adjust time to set the first component of the rotated $X$ to zero. The time derivative there is $-1$. Use as four coordinates the outer radius displaced from its central value, the second rotated $X$ component, the radial $P$ and the second rotated $Y$ component. Indeed $L=R\times P+X\times Y/2$ solves for transverse $P$ and $K=0$ for the first $Y$ component at the hit by $R\ne0$, $Y_x=-2$. The frame is locally fixed and the covering sign chosen along the incoming arc.
+
+Let $Q$ be this quarter map. It is locally invertible by transverse flow. Reversal acts on the hit coordinates by $S=(+,-,-,+)$ in diagonal sign notation. On the launch section, momentum reversal followed by exchange and a half turn has signs $D=(+,-,-,+)$ as well. Following the reversed incoming arc proves the exchanged map is $D Q^{-1} S Q$. Solve $Q(H)=S Q$ through degree three using the inverse of the linear part at each order. This route in \texttt{reversal.py} overlaps all 140 entries of the direct calculation and yields
+\[
+ \det U=-5.36384363\ \pm 2.15\cdot10^{-9}
+\]
+as printed in the first reversal log. The two routes share the interval kernel, initial section, arithmetic and final normal form test.
+
+\sub{Scalar root and diagnostics}
+The separate Python test \texttt{other\_root.py} uses only the collinear equations with ordinary real series for $(x,u,R,P)$ and reciprocals of $R\pm x^2/2$. It uses 140 steps, $N=47$, time radius $.05$, component changes $(.08,.75,.10,.20)$ and a bound of 4. Each disk inequality follows from the same first-exit proof, using the lower moduli $R\pm x^2/2-.10-.08|x|-.0032$. At centre time $|x|<10^{-26}$, $|u|<3$, $R>1$, $|P|<1$. Over $10^{-26}$ each changes by less than $.01$ by the scalar equations on that box. Thus the endpoint $P$ correction is below $200(10^{-26})^3$. Its tighter bracket lies within the first one.
+
+The floating diagnostic uses complex sampling, adaptive DOP853 and two-angle Fourier extraction. This separate implementation is only a consistency check. A known integrable map and four false inputs test the algebra. The code and log record the precise tests.
+
+\newpage
+\hd{12\quad Interpretation and limitations}
+\sub{What the proof would establish}
+The essential step is propagation of \emph{nonidentity} of two determinants. No numerical continuation over a full family is required for a theorem quantified over its analytic continuation. Even an orbit with zero twist, or with a low resonance, can have every tube filled in part by quasiperiodic motions at neighbouring momenta. At good members the reduced two-angle argument also works at fixed momentum by the same scaling with $B$ and two actions. The proof at exceptional members uses variation of momentum.
+
+The conclusion concerns confined quasiperiodic motion in a rotation-saturated tube. Outside the certified path an orbit at an isolated semisimple degeneracy may fail to have any nearby simple elliptic members. The density argument on page 7 would then not apply. Likewise, a catalogue entry might belong to another component or to a branch attached only at a bifurcation. Section 22 specifies the component independently of numerical catalogues or winding classes. The central Schubart orbit itself has collisions and does not define a compact trajectory in ordinary nonsingular phase space. It serves as a regularized seed. Sections 13--25 exclude isolated stable points on this component.
+
+\sub{Selected sources}
+{\small
+[1] M. H\'enon, \emph{A family of periodic solutions of the planar three-body problem, and their stability}, Celestial Mechanics 13 (1976), 267--285. DOI 10.1007/BF01228647. See also the conference account, DOI 10.1017/S0252921100052611. We used the abstract and the quotation in [2]. The original page 282 was unavailable in full.
+
+[2] M. R. Jankovi\'c, V. Dmitra\v sinovi\'c and M. \v Suvakov, Computer Physics Communications 250 (2020), 107052, section 6.1.
+
+[3] M. R. Jankovi\'c and V. Dmitra\v sinovi\'c, Physical Review Letters 116 (2016), 064301. Preprint arXiv:1604.08358, especially the conclusion.
+
+[4] R. Montgomery, \emph{Four Open Questions for the N-Body Problem}, Cambridge University Press, introductory excerpt, section $-1.2.5$.
+
+[5] Z.-J. Shang, \emph{A Note on KAM Theorem for Symplectic Mappings}, MPIM preprint 1996-116, Theorem 1.1 and remarks on pp.~4--5. Equation numbers refer to the preprint.}
+
+\sub{Credit and status}
+Singularitree directed the project. OpenAI Codex developed the arguments, conducted searches, wrote and ran code, and drafted the manuscript. A separate AI reported reproducing the computations. Its own numerical comparison was nonrigorous. Human peer review and priority remain unconfirmed.
+\newpage
+\hd{Appendix\quad Stability windows and exceptions}
+\sub{Non-isolated spectral stability suffices}
+In a real parameter chart call a point spectrally stable if all four reduced multipliers have modulus one, with multiplicities allowed. At a collision-free point that is a limit of distinct spectrally stable parameters, take a sequence of those parameters. Shrink the chart until the discriminant has no zero except possibly at the target, by section 6. The sequence then consists of simple elliptic members. Uniform closeness on the marked period, with rotations included, follows by continuous dependence and compactness. Section 8 applies. This proves the claim at every collision-free point of the closure of any nontrivial stability interval, regardless of internal degeneracies.
+
+In fact the excluded spectrally stable parameters, if any, are isolated and locally finite. A simple elliptic point is interior to stability, so each excluded point is a discriminant zero. Spectral degeneracy alone need not put a point in the closure of a stability window. For example take a planar symplectic block $\operatorname{diag}(-e^t,-e^{-t})$ and a constant rotation through an irrational multiple of $\pi$ in the second plane. At zero this family is linearly bounded. At every nonzero $t$ a hyperbolic direction confines the set of locally bounded two-sided trajectories to a proper subspace. This example only tests a logical inference. It is not a three-body counterexample.
+
+\sub{The local hypothesis in the Lean supplement}
+For the algebraic tests of section 6, outside the discriminant, order-four relations and zeros of the momentum derivative, include both nonzero determinants in the definition of a good point. These tests have a local dichotomy on the real arc. Either a neighbourhood has no good points or all sufficiently close distinct parameters are good. To see the extra assertion at an excluded point, take a punctured complex disc with no further exclusions of the first three kinds. Monodromy permutes four simple roots, so on the covering $t-t_0=u^{24}$ all roots become single-valued. They are bounded and extend holomorphically to zero. Choose eigenvectors by nonzero minors and normalize reciprocal pairs by division by their pairing. Shrinking the disc makes the chosen nonidentically zero minors and pairings nonzero off zero. These choices, the normal form formulas and derivatives in $L$ are meromorphic in $u$. Hence the product of determinants either vanishes identically or has no zero on a sufficiently small punctured disc. For an identically excluded neighbourhood the dichotomy is immediate.
+
+Lean checks the connectedness argument, neighbourhood selection, a determinant bound, a quadratic spectral test and uniqueness of a zero under strict monotonicity. There are also partial checks of the rank and iteration arguments of sections 23--25. It does not derive the dichotomy, prove those bounds or formalize the dynamical theorem.
+
+\newpage
+\hd{13\quad Constructing a whole path}
+The propagation argument starts with a germ. We now certify an actual path, including the intervening unstable arc and the entire approach to infinite hierarchy. The two charts have different length and time scales. We use $E_* = 3v^2-5/2$ with the exact shot of section 2. Our numerical bounds for $b$ refer to that energy. All coordinates refer to labelled bodies.
+
+\sub{First chart}
+On the launch section of section 3 take $c=g=0$ and use $0\le b\le1.4$ as parameter. Unknowns are $a,L,T$ where $T$ is the fictitious time to a symmetry hit. At launch use the lower root for $f$ in the quadratic energy constraint. More generally, allowing $c,g$ to vary for the section derivative, write
+\[
+ A_0=3/4+(b/a)^2,\quad k=bL/a^2,\quad
+ U=c^2+(L/a)^2+3g^2/4-E_*-1/a-2(a^2/4+b^2)^{-1/2},
+\]\[ \qquad f=(-k-\sqrt{k^2-A_0U})/A_0 .
+\]
+The checks give $a>0$ and positive discriminant. Thus the launch is transverse since the derivative with respect to $f$ at fixed $L$ is nonzero. We take the square root of $d$ with positive real part.
+
+Transport in the variables of section 2 to time $T$. In the frame of $R$ rotate $X,Y$ by minus half of $\arg R$ and $P$ by minus the whole angle. Denote the rotated variables by hats. Impose
+\[
+ \Re\widehat X=0,\qquad \Re\widehat P=0,\qquad \Im\widehat Y=0.
+\]
+At the hit the reduced reversal is $(X,Y,R,P)\mapsto(-\bar X,\bar Y,\bar R,-\bar P)$ in this frame. This is reflection combined with time reversal in physical variables. In the regularized variables it preserves $K$ and negates the symplectic form. The angular momentum is unchanged. The launch is fixed by another reversal, reflection in the vertical axis together with time reversal and permutation of the extremes. Both reversals therefore yield a relative periodic orbit by reflection of the solution arcs, squaring the exchanged half return to restore labels.
+
+At the hit $\Re\widehat X$ is transverse by direct check. On this section the reduced coordinates are $(|R|,\Im\widehat X,\Re\widehat P,\Im\widehat Y)$. Fixing the frame gives the standard symplectic form by restriction. The angular constraint eliminates $\Im\widehat P$ and transversality eliminates $\Re\widehat Y$ by the energy equation in that frame. Both section reversals are $S=\operatorname{diag}(1,1,-1,-1)$ in the indicated coordinate orders.
+
+\newpage
+\hd{14\quad Collision avoidance and stability}
+All along the first chart the time disks exclude collisions with the third body. To rule out $X=0$, write $R=(A,B)$, $P=(C,D)$, $X=(x,y)$, $Y=(u,v_y)$ and $w=B/(|R|+A)$. We check $A>0$. At every possible zero of $x+wy$ the sign of the derivative of $\Re\widehat X$ is that of
+\[
+ u+w v_y+\frac{3(AD-BC)(x^2+y^2)}{2|R|^2}\,y(1+w^2).
+\]
+This follows by differentiating $w=\tan(\arg R/2)$. The interval test encloses the whole real step. Either there is no zero, or the expression is negative. Two strictly decreasing crossings without an intervening nondecreasing zero are impossible. The hit at $T$ is consequently the only zero. The computed $\Im\widehat X$ is positive at the hit except at the initial Schubart parameter. On the first panel we use its strictly positive derivative along the implicit curve and its exact zero at the seed. The other panels use direct bounds.
+
+\sub{Quarter derivative}
+Let $Q$ denote the reduced derivative of transport from launch to hit on the fixed $E_*,L$ section. For a terminal observable $g$ and hit function $F$ its row is $g_z-g_T F_z/F_T$, with $z=(a,b,c,g_{\rm launch})$ varied at fixed time in the partial derivatives. By reversal the exchanged half derivative is
+\[
+ M=S Q^{-1} S Q.
+\]
+Indeed the second arc reverses the inverse first arc. Write $Q=\left(\begin{smallmatrix}A&B\\C&D\end{smallmatrix}\right)$ in two by two blocks, reusing letters. The upper left block of $M$ is $W=D^t A+B^t C$ by symplectic inversion. Since $M^{-1}=SMS$, $M+M^{-1}$ is block diagonal with blocks $2W$ and $2W^t$. Hence
+\[
+ \det(\lambda I-M)=\det((\lambda^2+1)I_2-2\lambda W).
+\]
+Indeed squaring both sides gives the same polynomial by reciprocal symmetry and both are monic. Put $h=\operatorname{tr}W/2$, $\Delta=(W_{11}-W_{22})^2/4+W_{12}W_{21}$. The two cosine values are $h\pm\sqrt\Delta$. We test $\Delta>0$, $1\pm h>0$, $(1\pm h)^2-\Delta>0$ for simple ellipticity. A negative $(1-h)^2-\Delta$ places 1 strictly between the cosines and proves instability.
+
+\newpage
+\hd{15\quad Two transitions, no isolated cases}
+There are 41 panels for $b$. The closed intervals in the table are unions of panels. Every check holds on the whole indicated set.
+\[
+\begin{array}{ll}
+ {}[0,.410] & \text{simple elliptic exchanged return}\\
+ {}[.410,.411] & \text{first transition}\\
+ {}[.411,.717] & \text{unstable}\\
+ {}[.717,.719] & \text{second transition}\\
+ {}[.719,1.4] & \text{simple elliptic exchanged return}
+\end{array}
+\]
+On each transition panel all the strict ellipticity tests of section 14 except $(1-h)^2-\Delta>0$ hold. The remaining expression has opposite signs at the two ends by adjacent panels. Its zeros are exactly occurrences of multiplier $+1$. We count them without resolving an interval sign at an unknown root.
+
+\sub{Link to the turning points}
+The linear equation $M v=v$ is equivalent to $(SQ-QS)v=0$. The off-diagonal block $B$ of $Q$ is invertible on both transition panels, so the equation has nonzero solutions exactly when the block $C$ is singular. That block differentiates the two odd hit coordinates with respect to the two even launch coordinates at fixed $L$ after eliminating time. With time retained, it is singular exactly when the three shooting equations have singular derivative in $(a,b,T)$.
+
+Write those equations as $\mathcal F(a,L,T;b)=0$, and $Z=(a,L,T)$. The verified contraction gives invertible $\mathcal F_Z$ throughout the solution. Thus the full differential has a one-dimensional kernel spanned by $(Z'(b),1)$. There is a nonzero vector in that kernel with $L$-component zero exactly when $L'=0$. This proves the equivalence. Moreover $C$ is checked nonzero, so the multiplier $+1$ has a one-dimensional eigenspace and is defective there.
+
+We verify strict monotonicity of $L'$ by solving
+\[
+ Z'=-\mathcal F_Z^{-1}\mathcal F_b,\qquad
+ Z''=-\mathcal F_Z^{-1}D^2\mathcal F[(Z',1),(Z',1)].
+\]
+The first interval gives $-13<L''<-12$, the second $8<L''<10$. The checks are in \texttt{folds.py}. They use a second degree directional expansion, doubling its quadratic coefficient. Hence each interval contains precisely one transition. Defective endpoints are included in the phase-volume result by limits. A square of a simple elliptic half return can have repeated multipliers. The discriminant of the labelled return is nonzero at the seed, hence zero only at isolated parameters along the analytic arc. Every such repetition in an elliptic window is therefore also covered by limits.
+
+\newpage
+\hd{16\quad Compactifying the retrograde end}
+Normalize the inner distance $|D|$ to one at launch. Set $B=q^{-2}Z$, $F=qP$ in the notation of section 3. Here $q$ is a scalar parameter of the chart, kept fixed also when differentiating one return. Write $D=(x,y),C=(c,d),Z=(a,b),P=(p,z)$ in this chart only. The launch has
+\[
+ D=(1,0),\quad C=(0,-u),\quad Z=(0,1),\quad P=(-v,0).
+\]
+Take $0<q\le .54$. The numerical equations extend to zero. Define
+\[
+ G_\pm=\frac{Z\pm q^2D/2}{|Z\pm q^2D/2|^3},\quad
+ W=(G_--G_+)/2,\qquad r=|Z+q^2D/2|.
+\]
+Hamilton's equations in normalized physical time are
+\[
+ \dot D=2C,\quad \dot C=-D/|D|^3+q^4W,\quad
+ \dot Z=\tfrac32 q^3P,\quad \dot P=-q^3(G_++G_-).
+\]
+Use time $\sigma$ with $dt=r\,d\sigma$. Integrate also $J$, initially zero, with
+$\dot J=3|P|^2/2-Z\cdot(G_++G_-)$.
+It gives $Z\cdot P=q^3J$. Solve for $u,v$ and terminal $\sigma$ by imposing
+\[
+ D\times Z=0,\qquad D\cdot C=0,\qquad J=0 .
+\]
+The last equation retains the radial balance even at $q=0$. For $q>0$ these are precisely collinearity and zero radial momenta, the second reversing symmetry. At zero the solution is
+\[
+ (u,v,\sigma)=(1/\sqrt2,\,2/\sqrt3,\,\pi/(2\sqrt2)).
+\]
+Indeed $D$ describes a clockwise unit circle with speed $\sqrt2$, while $Z,P$ are frozen and $\dot J=0$. The limiting outer motion in its own slow time has $\dot Z=3P/2,\ \dot P=-2Z/|Z|^3$ with circular counterclockwise initial data. This identifies the retrograde hierarchy. We use the limit of launch data and the equations, without asserting uniform convergence for unbounded physical time.
+
+The nine parameter panels cover $[0,.54]$. They verify positive $u,v$, negative energy, separation and the shooting equations over that continuum. The energy in these units is $u^2+3q^2v^2/4-1-2q^2/\sqrt{1+q^4/4}$. Rescale to $E_*$ when applying the analytic argument.
+
+\newpage
+\hd{17\quad The overlap and the outer derivative}
+At $b=1.4$ in the first chart the change of scale is
+\[
+ q=\sqrt{a/b},\quad u=-\sqrt a\,e,\quad v=-\sqrt b\, f,\quad
+ \sigma=T b/a^{3/2}.
+\]
+Indeed the regularized distance is $|B+D/2|=br$ before scaling, while physical time scales by $a^{-3/2}$. The first chart hit has both Jacobi vectors collinear and both momenta perpendicular. The change sends its solution to the last panel, with $0.53261<q<0.53262$ and maximum predictor discrepancy below $4\cdot10^{-7}$, inside the uniqueness box. The two arcs thus agree on an open overlap by strict inclusion and continuity. The change cannot collapse an interval to a point, since reversing the scaling using the energy recovers $b$. This constructs the path by taking the first chart up to that join, followed by decreasing $q$ to zero.
+
+\sub{Why direct multiplier bounds become difficult}
+The outer return approaches repeated multipliers. We remove vanishing factors before evaluating its characteristic polynomial. Use launch and hit sections given respectively by orthogonality and antiparallel alignment of $D,Z$. At both ends use as reduced coordinates
+\[
+ (E_r, |Z|, E_t, g),\qquad
+ E_r=2l^2/|D|-1,\quad E_t=-2l\,C_{\rm rad},
+ \quad l=D\times C,\quad g=P\cdot Z/|Z|.
+\]
+These are radial and tangential projections of the eccentricity vector and the outer radial variables. Both reversals again act by $S$.
+
+At launch write $\delta a,\delta b$ for changes in the two radii from one and $e=-u,\ p=-v$. Fixed total angular momentum gives the first component of $P$ as $(p+q(a e_{\rm new}-e))/b$. Differentiating energy gives $e_a=-H_a/H_e,e_b=-H_b/H_e$ with $s=(1+q^4/4)^{-1/2}$ and
+\[
+ H_a=1+3q^3pe/2+q^6s^3/2,\quad
+ H_b=-3q^2p^2/2+2q^2s^3,\quad H_e=2e+3q^3p/2.
+\]
+The radial momenta have no linear energy term. Use
+$\delta E_r=(2u^2-4ue_a)\delta a-4ue_b\delta b$ and $\delta E_t=2u\,\delta c$. The divisions are checked by successful finite interval inversion. At the hit the section is transverse and $D\cdot Z<0$. Invertibility of the computed derivative below establishes that the four output functions are local coordinates there too.
+
+\newpage
+\hd{18\quad Factoring the small terms}
+Write $\mathcal J$ for counterclockwise rotation through $\pi/2$, and set $n=-\mathcal J Z/|Z|,\ m=Z/|Z|$. Direct differentiation of
+\[
+ \mathcal E=-2l\mathcal J C-D/|D|,\quad
+ K=-2((D\times W)\mathcal J C+l\mathcal J W)
+\]
+gives $\dot{\mathcal E}=q^4 K$. The central-force terms cancel since $l\mathcal J D/|D|^2$ is the transverse part of $C$. The moving frame rotates at rate $q^3\omega$ with $\omega=3(Z\times P)/(2|Z|^2)$. Integrate four quantities from zero whose physical derivatives are
+\[
+ \omega\,m\cdot\mathcal E+q\,n\cdot K,\quad
+ -\omega\,n\cdot\mathcal E+q\,m\cdot K,\quad
+ 3g/2,\quad
+ \frac{3(Z\times P)^2}{2|Z|^3}-m\cdot(G_++G_-).
+\]
+Their values times $q^3$ equal the changes in $(n\cdot\mathcal E,m\cdot\mathcal E,|Z|,g)$. At launch the first two are $E_r,E_t$. At the hit the radial and tangential axes are $-m,n$. If $d_j$ are the four rows of derivatives of the integrated quantities after hitting-time correction, the quarter derivative is exactly
+\[
+ Q=\begin{pmatrix}0&0&-1&0\\0&1&0&0\\1&0&0&0\\0&0&0&1\end{pmatrix}
+ +q^3\begin{pmatrix}-d_2\\d_3\\d_1\\d_4\end{pmatrix}.
+\]
+Thus one row in each block is explicitly divisible by $q^3$.
+
+\sub{Four signs}
+For the blocks of $Q$, the checked quantities in order are
+\[
+ q^{-6}\det A\det D,\quad q^{-6}\det B\det C,\quad
+ -\det\begin{pmatrix} A&B\\-C&D\end{pmatrix},\quad\det Q .
+\]
+All are positive, using the factored rows even at zero. Put $M=S Q^{-1} S Q$. Its determinant is 1 and $M^{-1}=SMS$. Thus its polynomial is $\lambda^2 f(\lambda+\lambda^{-1})$ for monic quadratic $f$. It is also $\det(Q-\lambda SQS)/\det Q$. At $\lambda=-1,1$ this gives $16\det A\det D/\det Q,\ 16\det B\det C/\det Q$. At $\ii$, factoring $1-\ii$ leaves off-diagonal factors $\ii$ which can be moved by block conjugation to a minus sign on $C$. Hence $f(0)=4\det\left(\begin{smallmatrix} A&B\\-C&D\end{smallmatrix}\right)/\det Q<0$. For every $q>0$ the two roots lie in $(-2,0),(0,2)$, proving simple ellipticity of the exchanged return.
+
+\newpage
+\hd{19\quad Validating a continuous family}
+Each entry of \texttt{atlas.json} has endpoints in thousandths and three predictors $\bar Z$ given as power polynomials of degree nine in the affine coordinate $s\in[-1,1]$ with integer coefficients divided by $10^{15}$. Also stored are the radius $\delta$, derivative model degree, step count and first omitted time order. For each panel we enclose the equations at the predictor and their Jacobian throughout its sup-norm box. With $C$ the midpoint preconditioner computed in the code we verify per row
+\[
+ |(C\mathcal F(\bar Z))_i|+
+ \delta\sum_j |(I-C\mathcal F_Z)_{ij}| <\delta/2.
+\]
+Thus $C\mathcal F_Z$ is invertible by a geometric series and so are both factors. The map $Z\mapsto Z-C\mathcal F$ contracts the closed box into its concentric half. Banach's fixed point theorem applies for each parameter. The root is analytic by the implicit function theorem. Adjacent predictors differ by less than half a radius at common endpoints. The root on one side lies strictly inside the other box, so local uniqueness joins the two germs. The exact starting solutions at zero in each chart are inside the respective first boxes. At the two folds we repeat the contraction at radius $10^{-10}$ for sharper derivative bounds, with the same predictors.
+
+\sub{Parameter arithmetic}
+A degree $n$ model is a polynomial with interval coefficients. Terms of higher degree $j$ are put into coefficient $n$ multiplied by $[-1,1]$ since $|s^{j-n}|\le1$. For reciprocals and inverse square roots compute a polynomial $p$ through degree $n-1$ by the Euler recurrence. For a fixed selection of input coefficients, the residual $1-wp$ or $1-wp^2$ has lower coefficients exactly zero. Divide the interval remainder coefficient by the range of $w$ or $w(w^{-1/2}+p)$, respectively, using only nonzero denominators. This encloses the last coefficient. The argument is pointwise and does not require independent errors at distinct parameters. The direct square root is multiplication by the inverse square root.
+
+The basic transport carries real model values and first derivatives. The fold check additionally carries one second-order coefficient. Products include the product of first coefficients and powers include half the second derivative times the square of the first coefficient. In \texttt{box.cpp} the four slots for that mode are value, first coefficient, unused zero and second coefficient. In \texttt{folds.py} differentiation includes the varying final time through the step size. The other variational runs hold time fixed and add the endpoint vector field for the time column.
+
+\newpage
+\hd{20\quad Time and arithmetic error bounds}
+The time recurrence of section 10 uses the step $\Delta$ in the right side before dividing by the next index. It sums the coefficients at unit scaled time. For the first chart use section 9 with the full planar lower distance from the component bounds, a real starting component bound of 5 and a component bound of 6 in the complex disk. Its radius is chosen stepwise and checked by the displayed derivative tests of section 9.
+
+For the second chart use vector changes $(.11,.18,.055,.09)$ for $D,C,Z,P$. For the ninth component $J$ allow $1.2$. Set $d=.055+q_{\max}^2(.11)/2$ for the outer pair changes. Use $F(l,d)=(l+d)/(l-d)^3$ for a lower starting length $l>2d$ as on page 10. Let $F_i$ use the inner length and $.11$, and $F_o$ sum the two outer bounds. With upper norms enlarged by the changes, and $r_+$ bounding $r$ by the initial length plus $d$, check the associated first-exit tests using $r_+$ times
+\[
+ 2|C|,\quad F_i+q_{\max}^4F_o/2,\quad
+ 3q_{\max}^3|P|/2,\quad q_{\max}^3 F_o,\quad
+ 3|P|^2/2+|Z| F_o .
+\]
+In each case disk radius times bound plus $.002$ is below the change. All starting norms are below 4 for this shooting run. For the extra four integrals of section 18 the first eight components are independent of them. The program checks enlarged norms below 5, inner and outer radial inverse lengths below 2, $F_o<12$, $r_+<3$, $q_{\max}<1$, radius below 1 and starting integrals below 100 in modulus. Thus $|l|,|Z\times P|\le25$, $|K|\le600$, $|\mathcal E|\le260$, $|\omega|\le150$, frame norms below 10. Integration of the four displayed bounds permits the generous component bound $10^8$.
+
+For a first derivative column take $\epsilon=.001/(1+B)$ rounded down, where $B$ bounds each incoming derivative component. The component perturbations have vector norm below $.002$. For the fold use half that radius with $B$ also bounding quadratic coefficients. For time radius $R$, put $z=\sup|\Delta|/R$, adding $\epsilon\sup|\Delta'|$ to the numerator for the fold. Verify $z<1$. The time tail for derivative coefficient $j=0,1,2$ is bounded by $M z^N/((1-z)\epsilon^j)$, $M=6$ or $10^8$, by Cauchy in the perturbation variable and time. Add the error to the constant parameter enclosure at each step. No interpolation accuracy is assumed.
+
+\newpage
+\hd{21\quad Numerical trust and scope}
+\sub{Outward balls in the continuation}
+The seed uses Arb. The continuation uses Arb in Python and binary64 midpoint-radius enclosures in \texttt{box.cpp}. Here are the rounding assumptions. Use round-to-nearest IEEE arithmetic with gradual underflow, correctly rounded square root, no reassociation or fused contraction. The driver fixes compiler flags, and the code checks the rounding mode and subnormal flags. Input transfer selects a binary64 midpoint $m$ and verifies in Arb that the supplied radius covers the upper absolute deviation from $m$.
+
+For a rounded centre $x$ and nonnegative propagated error $e$, the radius is evaluated as
+\[
+ e(1+10^{-14})+3\cdot10^{-16}|x|+10^{-295}
+\]
+using the literals in the code. For addition the input error is the sum of radii. For multiplication of centres $a,b$ with radii $u,v$ it is $u(|b|+v)+|a|v$. For reciprocal the error is bounded by $u/(|a|(|a|-u))$, and for inverse square root by $u/((a-u)\sqrt{a-u})$ by the mean value theorem. The latter operations require $10^{-5}<|a|<10^5$, $2u<|a|$, and positive centre for the root.
+
+For clarity, unit roundoff is below $1.12\cdot10^{-16}$. The centre operations incur at most two roundings including the square root and reciprocal. The nonnegative error formulas need at most eight operations along any path before inflation, including the subtraction in the reciprocal denominator, whose result is at least half the centre magnitude. For accumulated high-degree products, the sum of at most eleven upper norms adds at most twelve roundings per path. Including final inflation and addition, even 32 successive factors $(1\pm1.12\cdot10^{-16})^{\pm1}$ change the scale by less than $4\cdot10^{-15}$. The relative margins above cover these and literal rounding. Absolute underflow errors of at most $2^{-1074}$ are covered separately by $10^{-295}$; the only small-divisor amplifications in a single primitive are below $10^{12}$ under the stated guards. Each primitive encloses before the next, including the high-degree tail sum. Nonfinite outputs fail the kernel checks. This is a hand-audited error argument, not a verified compiler or interval library.
+
+\sub{Independent check of scalar arithmetic}
+The optional \texttt{second.py} retains the ODE scheme but substitutes endpoint intervals for the above primitives. The code stores $[-l,h]$ as $(l,h)$ and sets SSE2 to round upward during transport. Lower endpoints are obtained by negating upper bounds of opposite quantities. Multiplication checks the four endpoint products for each sign. For $0<a\le b$ the inverse square root on $[a,b]$ has upper bound $\mathrm{up}(\sqrt{\mathrm{up}(1/a)})$ and negated lower bound $\mathrm{up}(-1/\mathrm{up}(\sqrt b))$. Any output centre $m$ works with radius $\max(\mathrm{up}(h-m),\mathrm{up}(l+m))$. This comparison still shares the polynomial recurrence and tail estimates.
+
+\sub{What remains to prove}
+The interval calculations describe a path. A separate local rank and global closedness argument is needed to show that this path and its reflection exhaust the marked component. Sections 22--25 give this argument.
+\newpage
+\hd{22\quad The full marked component}
+\sub{Space of solutions}
+Fix $E_*$. Let $\mathcal X$ consist of noncollision initial states with the specified energy, masses and centre constraints, together with a positive finite physical time $P$ of return modulo rotation, with all labels restored. Allow isolated regularizable binary collisions along the segment, continuing as on page 3. Exclude relative equilibria, triple collisions and other singular segments. Use the subspace topology of state and time. Identify rotations and phase shifts along the continued solution, retaining $P$, and give this space $\mathcal M$ the quotient topology. The mark need not be primitive. Impose no reflection, exchange or other discrete symmetry on $\mathcal X$.
+
+Let $\mathcal C$ be the connected component in $\mathcal M$ containing the two-collision Schubart solution with its full period. Let $\Gamma$ be the union of the path of sections 13--18, its reflection across the launch axis, and their common seed. Its mark is the physical time of the labelled return constructed by squaring. Infinite separation is excluded.
+
+\sub{Component theorem}
+We have $\mathcal C=\Gamma$. Every mark in this component is the least positive labelled period modulo rotations. Each collision-free spectrally stable member has the phase-volume property of page 1. This includes degenerate spectral endpoints. In particular no analytic continuation assumption is needed on a competing family in $\mathcal M$.
+
+\sub{The extra sign}
+Write $G_L$ for the exchanged return in a local reduced section, $M=D_zG_L$ at its centre. Let $P_L=G_L^2$ denote the labelled return map, distinguishing the map from the scalar period $P$. The equality holds as germs near the specified solution by equivariance, with the two successive hits chosen near the reference half periods. Exchange of the labels commutes with the dynamics and common rotations. The derivative $M$ never has eigenvalue $-1$. In the first chart use section 14,
+\[
+  \det(I+M)=4((1+h)^2-\Delta).
+\]
+The code now explicitly requires this last parenthesis to be positive throughout and greater than $1/2$ on the eleven panels covering $[.411,.717]$. Instability alone would not have implied it. In the outer chart the first sign and last sign of section 18 imply the same exclusion for every $q>0$. Reflection conjugates the maps at opposite momenta. At either transition $+1$ occurs. Everywhere else it is absent by sections 14--18.
+
+\newpage
+\hd{23\quad Local uniqueness without symmetry assumptions}
+\sub{A rank test at both folds}
+We prove
+\[
+  \operatorname{rank}D_{z,L}(P_L(z)-z)=4
+\]
+along the path. Since $G_L(z)=z$ there, the full derivative factors as $(I+M)D_{z,L}(G_L(z)-z)$, including its momentum column. Section 22 removes the first factor. Away from the folds $M-I$ is invertible. It remains to check the rank of the exchanged equation at the folds.
+
+Use the actual quarter map $Q_L$ and write $z=(x,y)$ with $x=(a,b)$ and $y=(c,g)$. Write $Q_L=(U,V)$ for its even and odd output pairs under $S$. The reversed second arc gives the germ $G_L=S Q_L^{-1} S Q_L$ by the two reversals on page 15. Indeed the hit reversal sends the forward outgoing arc to an incoming arc read backwards. In the launch frame its action followed by exchange is the launch reversal. Thus $Q_L(SG_Lz)=S Q_L(z)$. Equivalently test
+\[
+ R(z,L)=\tfrac12\{Q_L(Sz)-S Q_L(z)\}=0.
+\]
+At a fixed point its differential is $-\tfrac12 D_zQ_L(Sz) S$ times the exchanged residual differential, since the identical $L$ terms cancel in the difference. This factor is invertible by transverse transport.
+
+At $y=0$ the two rows of pairs of $DR$ are
+\[
+  -U_y\,dy,\qquad V_x\,dx+V_L\,dL.
+\]
+The first block is invertible by the block $B$ test of section 15. The second has rank two already on $(da,dL)$ at fixed $b$. Indeed the full three-equation Jacobian in $(a,L,T)$ is invertible by section 19. Its first equation has nonzero $T$ derivative. Eliminating that equation and column gives precisely $(V_a,V_L)$ by implicit differentiation. This proves the claimed rank even for variations breaking the launch symmetry.
+
+\sub{Exhaustion of the local zero set}
+The implicit function theorem now makes the labelled solution set a smooth analytic curve in the five section variables. The constructed curve is immersed there. In the first chart $b$ itself is a coordinate. In the outer chart $q=\sqrt{|D|/|B|}$ is recovered from the launch state even after scaling. This is a transverse section since $(D\cdot Z)^{\displaystyle\cdot}=-2u-3q^3v/2<0$ at launch in the outer units. The immersion between curves is locally open by the inverse function theorem. At the seed the two signs are supplied by reflection and the unique germ of section 4.
+
+\newpage
+\hd{24\quad From local to global}
+\sub{Orientation at the join}
+In the outer chart the normalized angular momentum is
+\[
+ L(q)=\sqrt{E(q)/E_*}\,(-u(q)+v(q)/q),
+\]
+where $E(q)$ is the energy of section 16. Indeed $D\times C=-u$ and $B\times F=v/q$ before dilation. As $q\downarrow0$, $E(q)\to-1/2$ and $v(q)\to2/\sqrt3$, so $L(q)\to+\infty$. At each $q>0$ the labelled residual has invertible $z$ derivative. Hence $L'(q)\ne0$, since otherwise its differentiated equation would force $z'(q)=0$ in contradiction to immersion. Therefore $L'(q)<0$ throughout the connected outer interval. This argument uses a common physical section near each point, changing the choice of coordinate units only by smooth conjugacy.
+
+On the first chart $L'(b)>0$ from the second fold to the join, by the positive second derivative at the fold and the same nonvanishing argument elsewhere. The two sides of the join agree by section 17 and take opposite sides of its momentum value. The chosen pieces consequently cover a whole neighbourhood there. One can also see the orientation directly from the local uniqueness of the graph over $L$.
+
+\sub{Openness}
+The section argument describes all solutions near the specified time. On a transverse section a nearby return modulo rotation with time close to $P$ must be the section hit defining $P_L$, by local uniqueness of the hitting time. Conversely a fixed point supplies that time. A different noncollision phase admits the same description by flowing to the launch section. These changes are continuous by transverse passage and the analytic binary transitions of section 2. Thus the inverse image of $\Gamma$ in $\mathcal X$ is open.
+
+\sub{Closedness}
+Take a convergent sequence in this inverse image with limit in $\mathcal X$. Its angular momenta are bounded. The divergence above, and its negative on the reflected side, keep its parameters in finitely many compact chart pieces. Pass to a subsequence of converging launches. Marks converge with the launches by integration of the regularized time factor on each arc. Every representative is obtained on one of the four arcs, using a fractional arc time in $[0,1]$ in the relevant regularized variable, and a common rotation. Take a subsequence with a fixed arc and convergent fraction and rotation by compactness. Positions depend continuously on these data even at a binary collision. The limiting positions exclude collision by membership in $\mathcal X$, so the momenta also converge to those of this representative. The limiting marked solution belongs to the inverse image. This proves closedness since $\mathcal X$ is metrizable.
+
+\newpage
+\hd{25\quad A marked period cannot shorten}
+The image $\Gamma$ is connected because the launches vary continuously and the two orientations meet at the seed. Being open and closed in $\mathcal M$, it equals $\mathcal C$. The argument uses no separation assumption on the phase quotient.
+
+\sub{Exclusion of multiple traversals}
+Fix an integer $m\ge2$. Consider the points of $\mathcal C$ for which $P/m$ is also a labelled return modulo rotation. This property is closed. In representatives it is continuous equality modulo the compact rotation group at time $P/m$. To justify continuity at binary passages, the physical time integral is strictly increasing, even at its isolated critical points, and depends continuously on the launch. Its inverse is continuous by bracketing the chosen time between two nearby times. A limiting subreturn lands at a rotation of the noncollision launch, so its positions exclude collision and momenta converge as well. This gives a saturated relatively closed set upstairs and thus a relatively closed set downstairs, since the component is open.
+
+At a point with this property use a local reduced section and the germ $H_L$ for the hit near $P/m$. Then $P_L=H_L^m$ as germs there, by transversality at each successive hit. For $H=H_L$ set
+\[
+ A(w)=\int_0^1 DH(w+t(Hw-w))\,dt,\qquad
+ K_0(w)=0,\quad K_{j+1}(w)=I+K_j(Hw)A(w).
+\]
+Use a convex coordinate ball and shrink the starting domain so the finitely many needed segments lie in it. The fundamental theorem of calculus gives $H^2w-Hw=A(w)(Hw-w)$. Induction by adding $Hw-w$ to $H^j(Hw)-Hw$ gives
+\[
+  H^m z-z=K_m(z)(Hz-z).
+\]
+At the subreturn the rightmost residual vanishes. The full differential thus factors through the square matrix $K_m(z)$, which must be surjective by section 23 and therefore invertible. It remains invertible locally. Every nearby marked solution satisfies $Hz=z$. Its $m$ successive equal physical flight times sum to the marked time by uniqueness of the final hit. Thus the property is also open.
+
+At Schubart the property fails by section 3. Connectedness excludes it everywhere, for each $m$. The return times form an additive subgroup by equivariance and uniqueness. Transversality isolates zero, so the positive return times are the multiples of a least one. This proves primitivity and completes the component theorem via sections 6--8, 15 and 18.
+
+\newpage
+\hd{26\quad Exact counts at a prescribed momentum}
+At the seed energy define $L_{\rm hi}=L(b_1)$ and $L_{\rm lo}=L(b_2)$. In the units of section 2 the bounds are
+\[
+ 0.736675<L_{\rm hi}<0.736684,\qquad
+ 0.522667<L_{\rm lo}<0.522678.
+\]
+Indeed each solution is within the stored box. For the two relevant momentum polynomials $\sum_{j=0}^9 c_js^j/10^{15}$ it suffices to add and subtract $10^{-8}+\sum_{j=1}^9 |c_j|/10^{15}$ at the constant term. The strict rational comparisons are in \texttt{momenta.py}. For another energy $E<0$ multiply all thresholds by $\sqrt{E_*/E}$.
+
+\sub{Number of members of $\mathcal C$ modulo phase and rotation}
+For $\ell=|L|>0$ the table counts labelled motions with the given signed momentum. A regular stable member here has all multipliers on the unit circle and no Jordan blocks. The column for folds records defective spectral endpoints separately.
+\[
+\begin{array}{l|ccc|c}
+ \text{range}&\text{regular stable}&\text{unstable}&\text{fold}&\text{total}\\ \hline
+ 0<\ell<L_{\rm lo}&1&0&0&1\\
+ \ell=L_{\rm lo}&1&0&1&2\\
+ L_{\rm lo}<\ell<L_{\rm hi}&2&1&0&3\\
+ \ell=L_{\rm hi}&1&0&1&2\\
+ \ell>L_{\rm hi}&1&0&0&1
+\end{array}
+\]
+At zero the seed is the only member. To prove the count, the derivative of momentum cannot vanish off the folds by immersion and the invertible fixed-point derivative in section 24. The signs of $L''$ at the folds and $L(0)=0$ thus give three strictly monotone pieces with successive momentum endpoints $0,L_{\rm hi},L_{\rm lo},+\infty$. The reflected path has negative momentum away from the seed.
+
+\sub{No double counting}
+The unstable piece is distinguished by its spectrum. At a fold the labelled derivative has eigenvalue $+1$, absent at all nonfold points. Only the two regular stable pieces could coincide for the same $\ell$ in the middle open interval. Equality modulo phase and rotation is open in this interval by the local uniqueness of the labelled solution over $L$, after moving to the same transverse section. It is closed, including under limits to the endpoints, by taking a subsequence of phase fractions and rotations as on page 26. If it held once, connectedness would imply equality at the lower endpoint, where one side is a fold and the other is regular. This is impossible. By primitivity the same count applies after forgetting the mark on this image.
+
+\newpage
+\hd{27\quad No persistent resonance of any order}
+There is a second use for the outer chart. For every fixed finite $r$, the labelled transverse multipliers have no relations of order $1$ through $r$ except on a locally finite set of parameters, excluding the infinite ends. The statement concerns one representative from each reciprocal pair. We include all multiple spectra in the exceptional set.
+
+\sub{A calculation at zero hierarchy parameter}
+Put $s_0=\pi/(2\sqrt2)$ and $\nu=\sqrt3$. At $q=0$, $Z,P$ are frozen and the inner eccentricity vector is constant. On the reference launch it vanishes. The four physical integrands of section 18 all vanish there. So variations of the time change and terminal time make no contribution to their first variations. The launch coordinates in section 17 remain regular for this calculation, since $H_e=-\sqrt2$, $e_a=1/\sqrt2$ and $2u^2-4ue_a=-1$. The fixed-momentum variation has $\delta(Z\times P)=0$ at zero, by the formula for the first component of $P$.
+
+In the coordinate order of section 17 the four derivative rows at zero are consequently
+\[
+ (d_j)_{j=1}^4=s_0\begin{pmatrix}
+ 0&0&\nu&0\\
+ -\nu&0&0&0\\
+ 0&0&0&3/2\\
+ 0&-2&0&0
+ \end{pmatrix}.
+\]
+Indeed $\omega=\nu$. The last derivative in the outer radius $b$ is the derivative of $3(Z\times P)^2/(2b^3)-2/b^2$ at $b=1$ with $Z\times P=2/\sqrt3$. Substitution gives
+\[
+ \lim_{q\downarrow0}\frac{\det A\det D}{q^6}
+ =\lim_{q\downarrow0}\frac{\det B\det C}{q^6}=3s_0^2,
+ \qquad \det Q\to1.
+\]
+Write the half-return pairs as $e^{\pm i\alpha}$ and $-e^{\pm i\beta}$ with $0<\alpha,\beta<\pi/2$ by section 18. Its polynomial at $1,-1$ has values $4(1-\cos\alpha)(1+\cos\beta)$ and $4(1+\cos\alpha)(1-\cos\beta)$ respectively. Thus $\alpha,\beta\to0$ and $\alpha/\beta\to1$.
+
+\sub{Using the limit}
+The labelled pairs have angles $2\alpha,2\beta$ up to signs. If a signed relation of fixed bounded order occurred arbitrarily near zero, select a subsequence with the same indices. The angle sum tends to zero, hence equals zero there. The ratio limit forces the indices to be opposites, hence $\alpha=\beta$. But the labelled discriminant is analytic even at zero by the outer equations and the factored $Q$, and nonidentically zero by continuation from Schubart. It has no zero sufficiently near zero on the punctured side. The product argument of section 6 now excludes persistent relations of every prescribed finite order along the full path.
+
+\newpage
+\hd{28\quad Many periodic motions in inertial space}
+\textbf{Additional theorem.} Fix a collision-free spectrally stable member of $\mathcal C$, a rotation-saturated open tube about it, and $0<\varepsilon<1$. On its energy shell there exist $c>0$ and $N_0$ such that for every integer $N\ge N_0$ the tube contains at least
+\[
+                         c N^{3-\varepsilon}
+\]
+distinct labelled periodic motions modulo phase and common rotation. They close in the inertial frame. Each has exactly $N$ visits during its least reduced period to a small local section chosen once for the tube and $\varepsilon$. The periods in physical time grow between two positive multiples of $N$. The integer counts section visits, with no numerical catalogue convention assumed. This assertion permits varying momentum. It uses no mapping KAM theorem.
+
+\sub{Higher finite order}
+Take $a=\varepsilon/6$ and fix an integer $r>2/a$. Choose a nearby primitive collision-free elliptic member in the tube with both twists nonzero and no relations up to order $r+1$, by sections 6, 15, 18, 25 and 27. Use a rotation-saturated primitive section as in section 8. Uniformly for nearby momenta, continue the canonical normalization of section 5 through degree $r$ in $w$. Here are details of the induction.
+
+Suppose the exact reduced return agrees through degree $d-1$ with the integrable rotation whose phases are the action gradient of a polynomial in $J$ with analytic coefficients in $L$. Compose on the left with its inverse. The residual degree $d$ term is a Hamiltonian vector field by the same closed-form argument as on page 6. Conjugation by a degree $d+1$ Hamiltonian changes its Hamiltonian at this order by the difference with its linear rotation pullback, since the nonlinear terms of the integrable rotation have degree at least three. On $w^k\bar w^l$ the divisor is $1-e^{i(k-l)\cdot\omega}$ up to sign. It is nonzero for $k\ne l$ by the choice of order. Remove these terms and add the remaining action polynomial to the integrable Hamiltonian, since action Hamiltonians commute. This starts at $d=2$ and leaves Cartesian error $O(|w|^{r+1})$.
+
+Lift each change as in section 5. The integrable lift uses the momentum derivative of that same polynomial for the last angle, adding a function of $L$ to the Hamiltonian to match the centre advance. The mixed symplectic equation then gives an angular discrepancy with $w$ derivative $O(|w|^r)$, vanishing in value at the centre, hence $O(|w|^{r+1})$ in value. All estimates admit any fixed finite number of derivatives in the scaled polar variables on a compact action ball away from the axes by analyticity.
+
+\newpage
+\hd{29\quad Winding targets and the return equations}
+Use the scaled chart of section 7, writing $x$ for its three angles. Put $\rho=N^{-a}$ and $T=N\rho^2$. The exact map has lifts
+\[
+  p'=p+O(\rho^r),\qquad x'=x+\xi+\rho^2 f_\rho(p)+O(\rho^r),
+ \quad f_\rho(p)=\mathcal B p+O(\rho^2)
+\]
+in $C^2$. The polar conversion costs one power of $\rho$ in the angles and in the scaled transverse actions. Here $\mathcal B$ is the invertible combined twist of the labelled return at the chosen member. The unperturbed angle increments are independent of $x$.
+
+Choose concentric action balls strictly inside the domain. For every large $N$ and every integer triple $k$ with
+\[
+          (2\pi k-N\xi)/T\in V
+\]
+there is a target $p_k$ in the smaller ball such that $N\xi+T f_\rho(p_k)=2\pi k$, where $V$ is a fixed open cube. Indeed take its closure inside the linear image of that ball. For $v\in V$ the map $p\mapsto\mathcal B^{-1}(v-(f_\rho(p)-\mathcal B p))$ contracts the closed ball into its interior for small $\rho$.
+
+\sub{Control over $N$ steps}
+Write $y=T(p-p_k)$, initially $|y|\le1$. In these coordinates one integrable step fixes $y$ and adds $\xi+\rho^2 f_\rho(p_k+y/T)$ to $x$. Its derivative differs from identity by $O(1/N)$ and its second derivative is $O(1/N)$. The exact step differs by $O(T\rho^r)$ in $C^1$, with $NT\rho^r\to0$. All first $N$ iterates stay in $|y|\le2$ by summing the action errors. Their derivatives are bounded by $(1+C/N)^N$. Comparing exact and integrable iterates, the sum $e_j$ of their uniform value and derivative differences satisfies
+\[
+  e_0=0,\qquad e_{j+1}\le(1+C/N)e_j+C T\rho^r.
+\]
+This follows by the chain rule, using the integrable second derivative to compare derivatives at different points. Thus $e_N=O(NT\rho^r)=o(1)$ uniformly, with angle differences on lifts.
+
+Taylor expansion now gives $x_N-x-2\pi k=\mathcal B y+o(1)$ in $C^1$ since $T\to\infty$. For each $x$ the equation has a solution $y=y(x)$ in the unit ball by contraction after moving the error to the other side and multiplying by $\mathcal B^{-1}$. Uniqueness there and the implicit function theorem give a smooth periodic graph.
+
+\newpage
+\hd{30\quad Closing the motions and counting them}
+\sub{An exactness argument}
+By section 7 the return is exact for the primitive $p\,dx$. The $N$th iterate is exact wherever the intermediate maps stay in the chart, by summing the pulled-back primitive differences. On the graph of section 29 the angle equation reads $x_N=x+2\pi k$. Restricting the exact difference gives the exact one-form
+\[
+                         (p_N-p)\,dx
+\]
+on the three-torus. A global scalar primitive attains its maximum there, and at that point $p_N=p$. Thus every admissible winding triple gives an actual periodic motion, including closure of the common rotation angle. All its flight segments stay in the prescribed tube for large $N$ by compactness, since the scaled actions stay bounded, and the flight times stay between positive constants. The return is a first return to the small local section by the primitive choice and the flow-box argument of section 8.
+
+\sub{Least reduced period and distinctness}
+Restrict to triples with $\gcd(k_1,k_2,N)=1$. All coordinate changes can be chosen independent of the common angle except for adding a correction to that angle. Thus the first two angles and the actions evolve independently of the common angle. If the reduced point first returned after $d<N$ visits, then $d$ would divide $N$, and the winding vector of the first two angles would be $N/d$ times an integer vector by repeating this reduced cycle. That contradicts the gcd condition. Hence there are exactly $N$ visits even modulo rotation.
+
+Changing the starting visit cyclically permutes the lifted increments without changing their sum. Changing the overall orientation leaves the increments unchanged by equivariance. Therefore distinct triples produce distinct motions modulo both equivalences. The same angle lift is used for all targets at each $N$.
+
+\sub{Counting}
+The winding cube contains a Cartesian product of three intervals of $m\ge c_0T$ consecutive integers, for a constant $c_0>0$ and large $N$. Among the first two coordinates at most
+\[
+  \sum_{p\mid N,\ p\ {\rm prime}}(m/p+1)^2
+    \le \tfrac34 m^2+(2m+1)\log_2 N
+\]
+pairs are excluded, since $\sum_{j=2}^\infty j^{-2}\le1/4+\int_2^\infty t^{-2}dt$ and the product of the distinct primes divides $N$. At least $m^2/8$ pairs remain for large $N$ and the last coordinate is unrestricted. Now $T^3=N^{3-\varepsilon}$, proving section 28. No stability assertion for these new motions is used or inferred.
+
+\newpage
+\hd{31\quad Scope of the proposed solution}
+\sub{A criterion independent of the shooting charts}
+Let $Y$ be any connected set of solutions in the space of section 22, with the marked Schubart solution in its closure. Then $Y$ lies in $\mathcal C$. Indeed $Y$ together with that limit is connected, since a separation would either separate $Y$ or separate a point from a set accumulating there. No particular launch symmetry or analytic parametrization of $Y$ enters this argument. The same applies after energy normalization provided the marked data are continuous after that normalization.
+
+Thus the result applies to a continuous family issuing from Schubart with the specified period, including passages through singularities of angular momentum as a parameter. A family that instead limits to a multiple traversal is a different question in this space. The long orbits in section 28 likewise carry their own marks. Their existence is consistent with the classification on page 28.
+
+\sub{What is proved about stability}
+The volume assertion is local at each orbit, with rotations saturated. The surrounding motions are collision-free, and their Liouville volume in every such tube is positive. The result gives no effective lower bound on that volume. The momentum of a surrounding motion may differ from that of the reference orbit. The argument does not assert a stability theorem within every joint level, or Lyapunov stability, and the term BHH alone imposes no connectedness or marking convention. The historical qualification on page 1 matters for interpretation.
+
+The additional count on pages 30--32 uses exact symplecticity and finite normalization. The periodic points constructed there do not by themselves yield any positive-measure result. The letter $N$ in this count is independent of the Taylor integration order used elsewhere. The count is for labelled orbits with the physical time orientation retained.
+
+\sub{Verification boundary}
+The proof proposal uses external results including Shang's Theorem 1.1 and the analytic and computational arguments above. \texttt{Component.lean} verifies the finite telescoping identity, a conditional inference from injectivity, the finite-dimensional rank implication, an abstract block argument and a clopen-set step. Its hypotheses on derivatives and local solution sets are discharged on paper only. The interval software has no formal refinement proof. All mathematical and software work in this revision was AI-assisted as disclosed on page 13. The separate AI audit supplied no independent rigorous interval enclosure. No priority claim or independent human certification is made.
+
+\end{document}

@@ -1,0 +1,4 @@
+PASS four by four fold minor = det(B) times section minor in a,L
+PASS palindromic polynomial and minus-one sign on generating chart
+PASS reversible counterexample to dropping the -1 check on an unstable panel
+seconds 2.572932690000016

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this research package and the accompanying preprint, including the version used."
+type: software
+authors:
+  - name: "Singularitree"
+title: "From Schubart to retrograde revolution"
+version: "1.0.0"
+repository-code: "https://github.com/Singularytree/schubart-component"
+keywords:
+  - celestial mechanics
+  - three-body problem
+  - KAM theory
+  - validated numerics
+  - Lean 4

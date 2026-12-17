@@ -1,0 +1,17 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+
+'Schubart.propagation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubart.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubart.seed_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubart.spectral_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubart.fold_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Rejected mutant Branch.lean Branch.lean:61:4: error: linarith failed to find a contradiction
+'Schubart.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubart.no_shortening' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubart.rank_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubart.fold_rank' does not depend on any axioms
+'Schubart.primitive_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Rejected mutant Component.lean Component.lean:26:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+elapsed both files with controls 168.22758232500007 peak child KiB 2030360

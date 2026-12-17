@@ -1,0 +1,11 @@
+limiting integrated derivative over tau Matrix([[0, 0, sqrt(3), 0], [-sqrt(3), 0, 0, 0], [0, 0, 0, 3/2], [0, -2, 0, 0]])
+determinant at sign 1 6*pi**2*z**2
+determinant at sign -1 6*pi**2*z**2
+two scaled coefficients divided by tau squared [3, 3]
+determinant at sign 1 0
+determinant at sign -1 0
+REJECT misordered rows
+determinant at sign -1 -6*pi**2*z**2
+REJECT outer tidal sign mutation
+PASS exact lattice comparisons 1568
+elapsed 0.4939910539999346
